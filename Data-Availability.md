@@ -1,5 +1,3 @@
-# Data Availability
-
 To be able to run the ETL pipeline, view the dashboard, etc. you will need the data source. You can definitely run the scraping script but you will also need some supporting data as well. You can download the data you need below.
 
 Raw data:
