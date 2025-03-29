@@ -18,3 +18,4 @@
 - [Correlations](https://github.com/fahminlb33/bogor-house-price/wiki/Correlations)
 - [Spatial amenities](https://github.com/fahminlb33/bogor-house-price/wiki/Spatial-Amenities)
 - [Benford distribution](https://github.com/fahminlb33/bogor-house-price/wiki/Benford-Distribution)
+- [SHAP](https://github.com/fahminlb33/bogor-house-price/wiki/SHAP)
