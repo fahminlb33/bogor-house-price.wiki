@@ -23,6 +23,8 @@ source .venv/bin/activate
 uv sync
 ```
 
+> Note: for every code block like the above, the author assumes you start executing the code in the root directory of the repo. Hence, the very first command will always be `cd`.
+
 After you have installed and prepped the workspace, the next step is to download the Bogor Shapefile. You can find it online or download it from the [data availability](https://github.com/fahminlb33/bogor-house-price/wiki/Data-Availability) page.
 
-Now you can continue to the next step.
+Now you can continue to the next guide.
