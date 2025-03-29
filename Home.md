@@ -1,5 +1,3 @@
-<h1 align="center">🏡 House Price Analysis in Bogor</h1>
-
 Welcome to the House Price Analysis in Bogor wiki!
 
 Here's you will find the documentation on how to perform the data analysis processes. If you're having trouble, contact me at [LinkedIn](https://www.linkedin.com/in/fahmi-noor-fiqri/) or email in my profile.
