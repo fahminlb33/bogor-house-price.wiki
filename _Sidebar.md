@@ -13,5 +13,5 @@
 
 ### Analyses
 
-- [Benford distribution]([#](https://github.com/fahminlb33/bogor-house-price/wiki/Benford))
-- [Spatial amenities]([#](https://github.com/fahminlb33/bogor-house-price/wiki/Spatial-Amenities))
+- [Benford distribution](https://github.com/fahminlb33/bogor-house-price/wiki/Benford)
+- [Spatial amenities](https://github.com/fahminlb33/bogor-house-price/wiki/Spatial-Amenities)
