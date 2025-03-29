@@ -35,8 +35,8 @@ Now there are two ways you can run the project:
 
 | Strategy | Tutorial Link |
 |----------|---------------|
-| You only want to use the (a) Power BI dashboard, the (b) Streamlit chat app, or the (c) MCP server using SSE transport and you don't care about the data pipeline, you can download the pre-built data and run the project using Docker Compose. | [Docker Path](./Run-Docker.md) |
-| You want to run the data pipeline, from scraping, modelling, and everything else | [Source Path](./Run-Source-1-Workspace.md) |
+| You only want to use the (a) Power BI dashboard, the (b) Streamlit chat app, or the (c) MCP server using SSE transport and you don't care about the data pipeline, you can download the pre-built data and run the project using Docker Compose. | [Docker Path](./runs/docker/Docker) |
+| You want to run the data pipeline, from scraping, modelling, and everything else | [Source Path](./runs/source/1-Workspace) |
 
 In both cases, you need these things:
 
