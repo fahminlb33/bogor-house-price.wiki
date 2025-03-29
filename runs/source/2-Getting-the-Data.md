@@ -60,7 +60,7 @@ Download the shapefiles ZIP and extract it to the `shp` directory.
 
 Now your data directory should look like this:
 
-![Data directory](../../images/dataset-dir.png)
+![Data directory](https://github.com/fahminlb33/bogor-house-price/wiki/images/dataset-dir.png)
 
 > Note: You can download the `norm_district.json` file from the data availability page. This file is a mapping from Rumah123 addresses to Shapefile address. I produced it myself after some EDA.
 
