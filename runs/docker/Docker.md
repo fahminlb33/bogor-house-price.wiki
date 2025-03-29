@@ -55,9 +55,7 @@ After you have prepared the above 3 secrets, you're ready to start the container
 
 ## Restoring the Database
 
-To seed the database, you can download the SQL dump from the button below (TODO, I'm still uploading the files).
-
-[![](https://img.shields.io/badge/SQL-Download-blue?logo=postgresql)](#)
+To seed the database, you can download the SQL dump from the [data availability](https://github.com/fahminlb33/bogor-house-price/wiki/Data-Availability) page.
 
 After you have downloaded the SQL dump, extract it and restore. You can use `psql` or tools like DBeaver to restore it. If you want to use `psql`, you can run:
 

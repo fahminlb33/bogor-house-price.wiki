@@ -35,8 +35,8 @@ Now there are two ways you can run the project:
 
 | Strategy | Tutorial Link |
 |----------|---------------|
-| You only want to use the (a) Power BI dashboard, the (b) Streamlit chat app, or the (c) MCP server using SSE transport and you don't care about the data pipeline, you can download the pre-built data and run the project using Docker Compose. | [Docker Path](./runs/docker/Docker) |
-| You want to run the data pipeline, from scraping, modelling, and everything else | [Source Path](./runs/source/1-Workspace) |
+| You only want to use the (a) Power BI dashboard, the (b) Streamlit chat app, or the (c) MCP server using SSE transport and you don't care about the data pipeline, you can download the pre-built data and run the project using Docker Compose. | [Docker Path](https://github.com/fahminlb33/bogor-house-price/wiki/Docker) |
+| You want to run the data pipeline, from scraping, modelling, and everything else | [Source Path](https://github.com/fahminlb33/bogor-house-price/wiki/From-Source) |
 
 In both cases, you need these things:
 
@@ -45,3 +45,5 @@ In both cases, you need these things:
 3. uv
 
 To get the Gemini API key, visit [Google AI Studio](https://aistudio.google.com). You can get the API key for free with limited usage.
+
+You will also need some supporting data which you can download from the [Data Availability](https://github.com/fahminlb33/bogor-house-price/wiki/Data-Availability) page.
