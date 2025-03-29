@@ -18,6 +18,9 @@ mkdir -p data/shp
 # create new venv
 uv venv
 
+# activate venv
+source .venv/bin/activate
+
 # install packages
 uv sync
 ```
