@@ -33,8 +33,8 @@ Now there are two ways you can run the project:
 
 | Strategy | Tutorial Link |
 |----------|---------------|
-| You only want to use the (a) Power BI dashboard, the (b) Streamlit chat app, or the (c) MCP server using SSE transport and you don't care about the data pipeline, you can download the pre-built data and run the project using Docker Compose. | [Docker Path](https://github.com/fahminlb33/bogor-house-price/wiki/Docker) |
-| You want to run the data pipeline, from scraping, modelling, and everything else | [Source Path](https://github.com/fahminlb33/bogor-house-price/wiki/From-Source) |
+| You only want to use the (a) Power BI dashboard, the (b) Streamlit chat app, or the (c) MCP server using SSE transport and you don't care about the data pipeline, you can download the pre-built data and run the project using Docker Compose. | [Docker Path](https://github.com/fahminlb33/bogor-house-price/wiki/Running-using-Docker) |
+| You want to run the data pipeline, from scraping, modelling, and everything else | [Source Path](https://github.com/fahminlb33/bogor-house-price/wiki/Running-from-Source) |
 
 In both cases, you need these things:
 
