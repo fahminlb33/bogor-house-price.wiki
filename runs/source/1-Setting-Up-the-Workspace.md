@@ -1,5 +1,3 @@
-# Setting Up the Workspace
-
 This project uses Python 3.11 and `uv` as the package manager. You can use tools like `mise` or `asdf` to install both Python and `uv`. Otherwise, follow the official documentation to install it.
 
 After you have installed Python and uv, execute these commands:

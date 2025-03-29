@@ -1,5 +1,3 @@
-# Running using Docker
-
 Docker is the preferred way to run the apps without the complicated data scraping and ETL processes. This repo contains 3 different apps:
 
 1. Power BI dashboard

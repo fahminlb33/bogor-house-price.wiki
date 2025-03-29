@@ -1,6 +1,3 @@
-# Phase 2 - Data, Data, Data
-
-
 #### Obtaining the Dataset
 
 In this step you will build your dataset.
